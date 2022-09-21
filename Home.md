@@ -1,6 +1,6 @@
 Welcome to the starlink wiki!
 
-All starink links:
+All starink links или 1082 линка сторлихк, более 99 страниц линков на разное:
 
 https://github.com/Starlink/starlink/search?l=html
 
